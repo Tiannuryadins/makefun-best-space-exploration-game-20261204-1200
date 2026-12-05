@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VOIDCARTOGRAPHER — chart 14 worlds before the Void eats the map</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="wrap">
+  <header id="topbar">
+    <div id="brand">✦ VOIDCARTOGRAPHER <span>chart it before the Void eats it</span></div>
+    <div class="res" id="r-fuel">⛽ Fuel <b>100</b></div>
+    <div class="res" id="r-hull">🛡 Hull <b>100</b></div>
+    <div class="res" id="r-crystal">◆ Crystal <b>0</b></div>
+    <div class="res" id="r-data">◉ Data <b>0</b></div>
+    <div class="res" id="r-credits">◎ Credits <b>60</b></div>
+    <div class="res gold" id="r-chart">🗺 Charted <b>0/14</b></div>
+    <div class="res danger" id="r-tide">🌑 Void Tide <b>0%</b></div>
+  </header>
+  <div id="main">
+    <aside id="left">
+      <h3>📜 CONTRACTS <span id="score">Score 0</span></h3>
+      <div id="contracts"></div>
+      <h3>🚀 SHIP MODULES <span id="modcount">0/8</span></h3>
+      <div id="modules"></div>
+      <h3>🏆 FEATS <span id="featcount">0/16</span></h3>
+      <div id="feats"></div>
+    </aside>
+    <div id="stage">
+      <canvas id="cv" width="860" height="620"></canvas>
+      <div id="banner"></div>
+      <div id="toast"></div>
+      <div id="overlay"></div>
+    </div>
+    <aside id="right">
+      <h3>🪐 TARGET</h3>
+      <div id="target">No world in range.<br><span class="dim">Fly to a glowing orbit ring, then press E to scan.</span></div>
+      <h3>🧭 SECTOR MAP</h3>
+      <canvas id="mini" width="248" height="150"></canvas>
+      <div id="legend">● charted &nbsp;○ uncharted &nbsp;<span class="purp">▓ Void</span> &nbsp;<span class="gold">★ Beacon</span></div>
+      <h3>📖 CAPTAIN'S LOG</h3>
+      <div id="log"></div>
+    </aside>
+  </div>
+  <footer id="controls">
+    <b>WASD / ←↑→↓</b> thrust &nbsp;·&nbsp; <b>SHIFT</b> boost (fuel) &nbsp;·&nbsp; <b>SPACE</b> brake &nbsp;·&nbsp;
+    <b>E</b> scan world &nbsp;·&nbsp; <b>F</b> land / dock &nbsp;·&nbsp; <b>Click world</b> set course (autopilot) &nbsp;·&nbsp;
+    <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute &nbsp;·&nbsp; <b>R</b> new voyage
+    <span id="objective">OBJECTIVE: chart 8 worlds, then light the Beacon ★ in the far east — before the Void Tide eats the map.</span>
+  </footer>
+</div>
+<script src="main.js"></script>
+</body></html>
